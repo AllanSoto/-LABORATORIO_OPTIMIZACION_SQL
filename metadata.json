@@ -1,0 +1,6 @@
+{
+  "name": "SQL Server Data Engineering & Optimization Lab",
+  "description": "A practical SQL Server laboratory demonstrating database design, ETL, advanced SQL, indexing, query optimization, execution plan analysis, and performance benchmarking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
